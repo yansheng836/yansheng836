@@ -21,8 +21,8 @@
 <!-- the first part of your README.md goes here! -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/yansheng836/hero-skin-lol-image/issues/1#issuecomment-7090076310) in [yansheng836/hero-skin-lol-image](https://github.com/yansheng836/hero-skin-lol-image)
-2. 🔒 Closed issue [#1](https://github.com/yansheng836/hero-skin-lol-image/issues/1) in [yansheng836/hero-skin-lol-image](https://github.com/yansheng836/hero-skin-lol-image)
+1. ℹ️ Labeled issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
+2. ❗ Opened issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
 <!--END_SECTION:activity-->
 
 <!-- the last part/remainder of your README.md goes here -->
