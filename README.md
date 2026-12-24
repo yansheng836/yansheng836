@@ -21,8 +21,8 @@
 <!-- the first part of your README.md goes here! -->
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
-2. ❗ Opened issue [#444](https://github.com/tall-1997/OpenMinis-Linux/issues/444) in [tall-1997/OpenMinis-Linux](https://github.com/tall-1997/OpenMinis-Linux)
+1. 🗣 Commented on [#3](https://github.com/yansheng836/ai-model-news/pull/3#issuecomment-8023451742) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
+2. ❌ Closed PR [#3](https://github.com/yansheng836/ai-model-news/pull/3) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
 <!--END_SECTION:activity-->
 
 <!-- the last part/remainder of your README.md goes here -->
