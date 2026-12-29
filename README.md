@@ -21,8 +21,8 @@
 <!-- the first part of your README.md goes here! -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3](https://github.com/yansheng836/ai-model-news/pull/3#issuecomment-8023451742) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
-2. ❌ Closed PR [#3](https://github.com/yansheng836/ai-model-news/pull/3) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
+1. 🚀 Published release [v1.2 支持PG10-PG19](https://github.com/yansheng836/pg_collect_pgsa/releases/tag/v1.2) in [yansheng836/pg_collect_pgsa](https://github.com/yansheng836/pg_collect_pgsa)
+2. 🗣 Commented on [#3](https://github.com/yansheng836/ai-model-news/pull/3#issuecomment-8023451742) in [yansheng836/ai-model-news](https://github.com/yansheng836/ai-model-news)
 <!--END_SECTION:activity-->
 
 <!-- the last part/remainder of your README.md goes here -->
